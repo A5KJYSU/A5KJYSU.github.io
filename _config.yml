@@ -7,7 +7,3 @@ future: true
 encoding: UTF-8
 
 markdown: kramdown
-
-# 单个换行即渲染为换行（<br>）：编辑器里怎么换行，页面上就怎么换行
-kramdown:
-  hard_wrap: true
